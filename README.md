@@ -18,15 +18,15 @@ Angular 22 進階開發練習專案，將 Start Bootstrap 的 SB Admin 2 後台�
 
 ## 技術棧
 
-- Angular `22.2.3`、Angular CLI／build `22.2.4`
-- TypeScript `6.0.x`（Angular 22 相容範圍）、RxJS `7.8.2`、Zone.js `0.16.3`
-- Node.js `24.22.1` LTS、npm `11.20.0`；`.nvmrc` 與 `package.json` 同步固定環境
-- Karma `6.4.4`／Jasmine `6`、ESLint `10`、Playwright `1.64.1`
+- Angular `22.3.4`、Angular CLI／build `22.3.2`
+- TypeScript `6.0.x`（Angular 22 相容範圍）、RxJS `7.8.2`、Zone.js `0.16.4`
+- Node.js `26.x` LTS、npm `11.21.3`；`.nvmrc` 與 `package.json` 同步固定環境
+- Karma `6.4.4`／Jasmine `6`、ESLint `10`、Playwright `1.66.0`
 - 保留 SB Admin 2 靜態 assets 與 NgModule 教學架構
 
 ## 安裝與執行
 
-先準備 Node.js 24.22.1；使用 nvm 的環境可執行 `nvm use`。
+先準備 Node.js 26.x；使用 nvm 的環境可執行 `nvm use`。
 
 ```bash
 npm ci
